@@ -137,11 +137,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
@@ -324,4 +327,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
