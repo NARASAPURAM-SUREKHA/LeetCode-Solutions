@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0144-binary-tree-preorder-traversal](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -331,4 +334,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
