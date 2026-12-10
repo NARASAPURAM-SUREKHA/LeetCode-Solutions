@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+| [1952-three-divisors](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1952-three-divisors) |
 | [2409-count-days-spent-together](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1952-three-divisors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3886-sum-of-sortable-integers](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3886-sum-of-sortable-integers) |
@@ -302,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+| [1952-three-divisors](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1952-three-divisors) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
 |  |
@@ -336,4 +339,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
