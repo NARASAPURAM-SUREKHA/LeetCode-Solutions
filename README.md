@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1512-number-of-good-pairs](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1512-number-of-good-pairs](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [1952-three-divisors](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1952-three-divisors) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2409-count-days-spent-together](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1952-three-divisors](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1952-three-divisors) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
 |  |
@@ -342,10 +345,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
