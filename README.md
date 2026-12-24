@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+| [0067-add-binary](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0263-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0067-add-binary](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0115-distinct-subsequences](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0190-reverse-bits) |
 | [0645-set-mismatch](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0645-set-mismatch) |
@@ -330,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
