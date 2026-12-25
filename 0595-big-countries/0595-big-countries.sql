@@ -1,2 +1,2 @@
 # Write your MySQL query statement below
-select NAME,population,area from world where area >= 3000000 or population >= 25000000;
+Select NAME,population,area from world where area >=3000000 or population >= 25000000;
