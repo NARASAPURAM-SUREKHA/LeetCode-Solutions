@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0084-largest-rectangle-in-histogram](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
