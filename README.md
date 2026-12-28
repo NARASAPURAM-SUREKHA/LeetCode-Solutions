@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [1357-apply-discount-every-n-orders](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1441-build-an-array-with-stack-operations](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -301,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0144-binary-tree-preorder-traversal](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
+| [1441-build-an-array-with-stack-operations](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/0258-add-digits) |
+| [1441-build-an-array-with-stack-operations](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/NARASAPURAM-SUREKHA/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
